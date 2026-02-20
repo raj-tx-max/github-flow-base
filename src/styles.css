@@ -2,10 +2,10 @@ body {
   font-family: Arial, Helvetica, sans-serif;
   font-size: 18px;
 .header {
-  height: 50px;
+  height: 51px;
   display: flex;
   justify-content: center;
-  align-items: leftr;
+  align-items: center;
   border-bottom: 1px solid black;
 }
 }
