@@ -5,7 +5,7 @@ body {
   height: 50px;
   display: flex;
   justify-content: center;
-  align-items: center;
+  align-items: leftr;
   border-bottom: 1px solid black;
 }
 }
